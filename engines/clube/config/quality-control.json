@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "skill": "clube-ebooks",
+  "scope": {
+    "platform": "Clube de Autores",
+    "language": "pt-BR",
+    "digital_formats": [
+      "PDF",
+      "EPUB",
+      "DOCX"
+    ],
+    "optional_print_products": [
+      "print_interior",
+      "print_cover_front",
+      "print_cover_back",
+      "print_cover_spine",
+      "print_cover_wrap",
+      "print_cover_estimated"
+    ],
+    "required_product_roles": [
+      "reading_pdf",
+      "print_interior",
+      "epub",
+      "editable_docx",
+      "ebook_upload_cover"
+    ],
+    "title_root_layout": [
+      "MASTER.json",
+      "reading_pdf",
+      "print_interior",
+      "epub",
+      "editable_docx",
+      "Images/"
+    ],
+    "technical_directory": "<project>/Work Files/<platform>/Technical/<Title>",
+    "role_extensions": {
+      "reading_pdf": [
+        ".pdf"
+      ],
+      "epub": [
+        ".epub"
+      ],
+      "editable_docx": [
+        ".docx"
+      ],
+      "ebook_upload_cover": [
+        ".jpg",
+        ".jpeg"
+      ],
+      "print_interior": [
+        ".pdf"
+      ],
+      "print_cover_front": [
+        ".jpg",
+        ".jpeg"
+      ],
+      "print_cover_back": [
+        ".jpg",
+        ".jpeg"
+      ],
+      "print_cover_spine": [
+        ".jpg",
+        ".jpeg"
+      ],
+      "print_cover_wrap": [
+        ".jpg",
+        ".jpeg"
+      ],
+      "print_cover_estimated": [
+        ".jpg",
+        ".jpeg"
+      ]
+    }
+  },
+  "commands": {
+    "skill_check": "scripts/validate_skill.py",
+    "test_suite": [
+      "tests/test_clube.py",
+      "tests/test_epub_accessibility.py",
+      "tests/test_localized_edition_and_epubcheck.py",
+      "tests/test_reliability_envelope.py",
+      "tests/test_typography_profile.py",
+      "scripts/run_event_loop_regression.py",
+      "scripts/run_hardening_regression.py",
+      "scripts/validate_reliability_envelope.py"
+    ],
+    "build": "scripts/build_all.py",
+    "qa_module": "scripts/clube_qa.py",
+    "delivery_validation": "scripts/package_delivery.py"
+  },
+  "quality_policy": {
+    "ace_is_bound_to_exact_epub_sha256": true,
+    "never_promote_unverified_or_not_available_to_pass": true,
+    "automated_checks_do_not_claim_editorial_or_platform_approval": true,
+    "submission_and_physical_proof_are_separate_gates": true,
+    "isbn_must_come_from_an_assigned_project_record": true,
+    "local_document_readiness_excludes_external_actions": true,
+    "cataloging_sheet_required_by_default": false
+  },
+  "output_policy": {
+    "generate_python_files_in_book_directories": false,
+    "keep_skill_tools_inside_skill_scripts_directory": true,
+    "qa_reports_are_not_delivery_products": true,
+    "digital_pdf_and_print_pdf_are_distinct_products": true,
+    "generate_delivery_zip": false,
+    "create_language_subdirectory": false,
+    "replace_canonical_files_in_place": true,
+    "create_versioned_duplicate_filenames": false,
+    "keep_technical_files_under_platform": false,
+    "non_delivery_directory": "<project>/Work Files/<platform>/",
+    "document_directory": "<title>/",
+    "cover_directory": "<title>/Images/"
+  }
+}

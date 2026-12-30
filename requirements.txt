@@ -1,0 +1,5 @@
+-r engines/clube/requirements.txt
+-r engines/lulu/requirements.txt
+pypandoc_binary>=1.15
+PyMuPDF>=1.25
+langcodes>=3.4

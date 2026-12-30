@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "framework": "LLM Reliability Engineering Framework",
+  "domain": "digital-publishing",
+  "non_compensatory_gates": true,
+  "canonical_flow": [
+    "PROJECT_INTENT",
+    "CONTEXT",
+    "AUTHORITY",
+    "STRUCTURE",
+    "SEML",
+    "MSH",
+    "TESTABILITY",
+    "DELIVERY"
+  ],
+  "dimensions": {
+    "project_intent_maturity": {
+      "minimum_execution_level": "PIM-4",
+      "minimum_release_level": "PIM-5",
+      "required_fields": [
+        "objective",
+        "audience_context",
+        "deliverable",
+        "constraints",
+        "inputs_evidence",
+        "non_goals",
+        "decision_criteria",
+        "acceptance_validation",
+        "failure_cases",
+        "delivery_contract"
+      ],
+      "discovery_mode_on_gap": true
+    },
+    "context_efficiency": {
+      "classes": [
+        "REQUIRED",
+        "SUPPORTING",
+        "HISTORICAL",
+        "REDUNDANT",
+        "STALE",
+        "CONFLICTING",
+        "IRRELEVANT"
+      ],
+      "active_context": [
+        "current project brief and edition lock",
+        "semantic book master",
+        "active distribution profile",
+        "only applicable format QA",
+        "current official platform evidence",
+        "validated release state"
+      ],
+      "principle": "decision-relevant signal over context volume"
+    },
+    "authority_quality": {
+      "precedence": [
+        "explicit current user-supplied identifiers/assets",
+        "current official Lulu documentation and current platform/template evidence",
+        "applicable publishing/accessibility standards and validator outputs",
+        "semantic editorial master and approved editorial locks",
+        "validated supplied project context",
+        "historical assumptions"
+      ],
+      "raw_source_count_affects_score": false,
+      "controls": [
+        "provenance",
+        "precedence",
+        "freshness",
+        "contradiction_resolution",
+        "decision_traceability",
+        "source_classification"
+      ]
+    },
+    "structural_reliability": {
+      "required_controls": [
+        "state_model",
+        "transition_model",
+        "validator",
+        "schema_contract",
+        "regression_surface",
+        "dependency_integrity",
+        "delivery_gate",
+        "manifest_or_checksum"
+      ]
+    },
+    "seml": {
+      "config": "config/event-loop.json",
+      "policy": "correction and revalidation precede delivery; no persistent learning store"
+    },
+    "msh": {
+      "config": "config/hardening.json",
+      "policy": "control variance through authority, fingerprints, variation classes, factor routing, regression and dependency DAG"
+    },
+    "testability": {
+      "contract": [
+        "rule",
+        "invariant",
+        "test",
+        "expected_failure",
+        "expected_recovery"
+      ],
+      "required": [
+        "automated_tests",
+        "validator",
+        "regression_tests",
+        "schema_validation",
+        "acceptance_criteria"
+      ],
+      "failure_cases": [
+        "invented or stale ISBN/barcode",
+        "cross-format gate contamination",
+        "stale downstream artifact after semantic change",
+        "unvalidated release-status promotion",
+        "editorial lock mutation during technical reconciliation"
+      ]
+    },
+    "delivery_integrity": {
+      "required": [
+        "PDF/EPUB/DOCX lineage to one semantic master",
+        "channel-specific metadata and cover surfaces",
+        "manifest and SHA-256 lineage",
+        "truthful release state",
+        "complete package regenerated after final-input changes"
+      ],
+      "dependency_contract": "config/dependency-contract.json",
+      "stale_downstream_must_block": true,
+      "complete_package_required": true
+    }
+  }
+}

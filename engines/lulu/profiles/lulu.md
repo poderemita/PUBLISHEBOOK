@@ -1,0 +1,3 @@
+# Lulu EN-US eBooks
+
+Use [publication channels](../references/publication-channels.md) for the active DOCX/EPUB-only, two-channel delivery contract. English EPUB is the retail deliverable; DOCX is editable source or alternative converter input. Prepare channel-specific covers from approved layered sources. Keep no PDF, print, barcode or physical-proof product/gate in the final delivery. Confirm exact metadata and EPUB ISBN for Global Distribution, run EPUBCheck/Ace on final bytes and inspect the platform preview. A complete local editorial package is separate from platform submission and retailer listing. Never pay or publish without authorization.

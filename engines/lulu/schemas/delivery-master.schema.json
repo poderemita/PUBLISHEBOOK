@@ -1,0 +1,345 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Book delivery specification",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "identity",
+    "covers",
+    "sources",
+    "approval",
+    "products",
+    "files",
+    "delivery_contract"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "title",
+        "author",
+        "edition",
+        "platform",
+        "language"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "platform": {
+          "const": "Lulu"
+        },
+        "language": {
+          "const": "en-US"
+        }
+      }
+    },
+    "covers": {
+      "type": "object"
+    },
+    "template": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "semantic_master",
+        "required_assets"
+      ],
+      "properties": {
+        "semantic_master": {
+          "type": "string"
+        },
+        "required_assets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": [
+        "submission_ready",
+        "RTP_READY"
+      ],
+      "properties": {
+        "submission_ready": {
+          "type": "boolean"
+        },
+        "RTP_READY": {
+          "type": "boolean"
+        }
+      }
+    },
+    "products": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role",
+          "canonical_path"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "upload": {
+            "type": "boolean"
+          },
+          "canonical_path": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "bytes",
+          "sha256"
+        ],
+        "properties": {
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "release_history": {
+      "type": "object",
+      "required": [
+        "current_approved",
+        "previous_approved",
+        "active_candidate"
+      ],
+      "properties": {
+        "current_approved": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/approvedRelease"
+            }
+          ]
+        },
+        "previous_approved": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/approvedRelease"
+            }
+          ]
+        },
+        "active_candidate": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/activeCandidate"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "technical_configurations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/technicalConfiguration"
+      }
+    },
+    "delivery_contract": {
+      "type": "object",
+      "properties": {
+        "archive": {
+          "type": "object",
+          "properties": {
+            "canonical_filename": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "epub": {
+          "type": "object",
+          "required": [
+            "canonical_path",
+            "channels"
+          ],
+          "properties": {
+            "canonical_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "channels": {
+              "type": "array",
+              "items": {
+                "enum": ["bookstore", "global_distribution"]
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "uniqueItems": true
+            }
+          }
+        },
+        "upload_replicas": {
+          "type": "array",
+          "maxItems": 0,
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "canonical_path"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "canonical_path": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "archive",
+        "epub"
+      ]
+    },
+    "validation_evidence": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "approvedRelease": {
+      "type": "object",
+      "required": [
+        "version",
+        "approved_at",
+        "package_filename",
+        "package_sha256"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approved_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "package_filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "package_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "approval_record": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "activeCandidate": {
+      "type": "object",
+      "required": [
+        "version",
+        "status",
+        "artifact_path",
+        "sha256"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "IN_PROGRESS",
+            "REVIEW_REQUIRED",
+            "VALIDATION_PENDING"
+          ]
+        },
+        "artifact_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "technicalConfiguration": {
+      "type": "object",
+      "required": [
+        "id",
+        "path",
+        "path_base",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path_base": {
+          "enum": [
+            "PROJECT_ROOT",
+            "TITLE_DIR"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "required_for_build": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

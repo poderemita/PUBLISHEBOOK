@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "title": "Clube Editorial Sample",
+    "subtitle": "A Small Demonstration of the Editorial Pipeline",
+    "author": "Example Author",
+    "language": "pt-BR",
+    "publisher": "Example Imprint",
+    "description": "A compact sample used to smoke-test clube-ebooks.",
+    "edition": "1ª edição",
+    "format_isbns": {
+      "epub": null,
+      "paperback": null,
+      "hardcover": null,
+      "pdf_ebook": null
+    }
+  },
+  "front_matter": [
+    {
+      "title": "Copyright",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Copyright © 2026 Example Author. All rights reserved."
+        }
+      ],
+      "role": "copyright"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "A Semantic Source",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A professional digital edition should begin with a semantic manuscript rather than a finished page layout."
+        },
+        {
+          "type": "heading2",
+          "text": "One source, several renderings"
+        },
+        {
+          "type": "paragraph",
+          "text": "The PDF controls composition. EPUB adapts to the reader. The Kindle DOCX remains clean for Kindle Create."
+        },
+        {
+          "type": "bullet_list",
+          "items": [
+            "Premium PDF",
+            "EPUB 3.3",
+            "Kindle source DOCX"
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Consistency is not the same as pixel identity.",
+          "attribution": "Editorial principle"
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Quality Assurance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every final file should be structurally checked, and fixed-layout outputs should be rendered for visual inspection."
+        },
+        {
+          "type": "numbered_list",
+          "items": [
+            "Build",
+            "Validate",
+            "Render",
+            "Inspect",
+            "Correct",
+            "Rebuild"
+          ]
+        }
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "title": "About the Author",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Replace this sample biography with the author biography supplied for the real book."
+        }
+      ],
+      "role": "about_author"
+    }
+  ],
+  "distribution": {
+    "distributor": "clube",
+    "print": {
+      "format": "A5",
+      "binding": "paperback_flaps"
+    },
+    "print_external_distribution": false,
+    "ebook_external_distribution": false
+  }
+}

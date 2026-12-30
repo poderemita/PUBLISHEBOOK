@@ -1,0 +1,36 @@
+{
+  "runtime_generated": [
+    "book.json",
+    "interior.pdf",
+    "book.epub",
+    "book-source.docx",
+    "book-digital.pdf",
+    "qa-report.json",
+    "manifest.json",
+    "checks.json",
+    "MASTER.json"
+  ],
+  "external": [
+    "EPUBCHECK_JAR",
+    "EPUBCHECK_JAVA",
+    "ace",
+    "Clube live template",
+    "ISBN allocation source",
+    "PDF/X conformance validator"
+  ],
+  "informational": [
+    "1st Edition",
+    "6×9"
+  ],
+  "optional": [
+    "playwright",
+    "Ghostscript",
+    "physical proof"
+  ],
+  "informational_source_patterns": [
+    "references/*.md",
+    "examples/*.json"
+  ],
+  "ignore_edges": [],
+  "dependency_policy": "Missing mandatory build libraries are NOT_AVAILABLE; external or manual gates remain pending, never PASS"
+}

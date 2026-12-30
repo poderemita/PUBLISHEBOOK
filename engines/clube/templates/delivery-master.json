@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "title": null,
+    "author": null,
+    "edition": null,
+    "platform": null,
+    "language": null
+  },
+  "print": {
+    "interior": null,
+    "page_count": null,
+    "pdf_canvas_mm": null,
+    "trim_mm": null,
+    "paper": {
+      "value": null,
+      "status": "REQUIRED"
+    },
+    "binding": {
+      "value": null,
+      "status": "REQUIRED"
+    }
+  },
+  "covers": {
+    "images": [],
+    "spine": {
+      "width_mm": null,
+      "status": "REQUIRED"
+    }
+  },
+  "template": {
+    "original_filename": null,
+    "sha256": null,
+    "origin": null,
+    "verification_status": "REQUIRED"
+  },
+  "sources": {
+    "semantic_master": null,
+    "required_assets": []
+  },
+  "approval": {
+    "editorial_status": "UNVERIFIED",
+    "submission_ready": false,
+    "RTP_READY": false,
+    "physical_proof_reviewed": false,
+    "pending": []
+  },
+  "products": [],
+  "files": {},
+  "release_history": {
+    "current_approved": null,
+    "previous_approved": null,
+    "active_candidate": null
+  },
+  "technical_configurations": [],
+  "delivery_contract": {
+    "title_folder_layout": "DIRECT_TITLE_FOLDER",
+    "delivery_archive_created": false,
+    "technical_directory": "Technical/<Título>"
+  }
+}

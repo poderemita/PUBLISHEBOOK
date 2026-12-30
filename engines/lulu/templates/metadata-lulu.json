@@ -1,0 +1,61 @@
+{
+  "platform": "Lulu",
+  "channel": "global_distribution",
+  "release_stage": "pre_isbn",
+  "title": "",
+  "subtitle": "",
+  "author": "",
+  "language": "en-US",
+  "series": "",
+  "volume": null,
+  "publication_year": null,
+  "isbn": null,
+  "publisher_imprint": null,
+  "rights": "",
+  "description": "",
+  "keywords": [],
+  "bisac": [],
+  "thema": [],
+  "cover": {
+    "retail_master_px": [
+      1600,
+      2560
+    ],
+    "global_distribution_epub_cover_px": [
+      612,
+      792
+    ],
+    "bookstore_ebook_cover_rule": "625x1000 minimum; 10000x10000 maximum; RGB; <=5 MB; use current uploader",
+    "internal_epub_cover_px": [
+      1000,
+      1600
+    ]
+  },
+  "qa": {
+    "epubcheck": {
+      "status": "PENDING",
+      "version": null,
+      "fatals": null,
+      "errors": null,
+      "warnings": null
+    },
+    "ace": {
+      "status": "PENDING",
+      "version": null,
+      "overall_outcome": null
+    },
+    "artifact_consistency": "PENDING"
+  },
+  "publication_format": "epub",
+  "format_isbns": {
+    "epub": null
+  },
+  "barcode": {
+    "required": false,
+    "placement": "NOT_APPLICABLE_TO_EBOOKS"
+  },
+  "identifier_source_file": null,
+  "identifier_integration_activated": false,
+  "ace_report_file": null,
+  "docx_profile": "editable"
+}

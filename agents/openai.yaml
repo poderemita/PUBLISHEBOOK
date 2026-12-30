@@ -1,0 +1,7 @@
+interface:
+  display_name: "PUBLISHEBOOK"
+  short_description: "Write, design, and audit digital and print books"
+  default_prompt: "Use $publishebook to develop my book and prepare its cover and interior for publication."
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  brand_color: "#003942"

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "principle": "load decision-relevant signal; stored knowledge is not automatically active context",
+  "always_active": [
+    "SKILL.md",
+    "config/reliability-envelope.json"
+  ],
+  "on_demand": [
+    "references/**",
+    "tasks/**",
+    "profiles/**",
+    "config/event-loop.json",
+    "config/hardening.json",
+    "config/distribution_profiles.json",
+    "config/editorial_defaults.json",
+    "templates/**"
+  ],
+  "historical": [
+    "CHANGELOG.md",
+    "references/v1.6.1-audit.md"
+  ],
+  "excluded": [
+    "scripts/**",
+    "tests/**",
+    "schemas/**",
+    "examples/**",
+    "requirements.txt"
+  ]
+}

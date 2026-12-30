@@ -1,0 +1,86 @@
+{
+  "version": "2.0.0",
+  "language": "en-US",
+  "tasks": {
+    "edit": [
+      "linguistics",
+      "copyeditor"
+    ],
+    "chapter": [
+      "development",
+      "copyeditor"
+    ],
+    "research": [
+      "research",
+      "director"
+    ],
+    "write": [
+      "director",
+      "research",
+      "development",
+      "linguistics"
+    ],
+    "proof": [
+      "proofreader",
+      "qa"
+    ],
+    "cover": [
+      "creative",
+      "designer",
+      "platform",
+      "qa"
+    ],
+    "audit": [
+      "proofreader",
+      "qa"
+    ],
+    "produce": [
+      "director",
+      "designer",
+      "qa"
+    ],
+    "full": [
+      "director",
+      "research",
+      "development",
+      "linguistics",
+      "copyeditor",
+      "proofreader",
+      "creative",
+      "designer",
+      "qa"
+    ]
+  },
+  "roles": [
+    "docx",
+    "epub",
+    "reading",
+    "interior",
+    "front",
+    "wrap"
+  ],
+  "gate_names": {
+    "Q01": "Scope",
+    "Q02": "Research evidence",
+    "Q03": "Manuscript completeness",
+    "Q04": "Editorial consistency",
+    "Q05": "Language",
+    "Q06": "Visual identity",
+    "Q07": "File production",
+    "Q08": "Accessibility",
+    "Q09": "Channel compliance",
+    "Q10": "Cross-format parity",
+    "Q11": "Artifact integrity",
+    "Q12": "Handoff"
+  },
+  "weights": {
+    "originality": 20,
+    "audience": 15,
+    "typography": 15,
+    "composition": 15,
+    "thumbnail": 10,
+    "contrast": 10,
+    "narrative": 10,
+    "series": 5
+  }
+}

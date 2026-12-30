@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "required_target_ids": [
+    "global-distribution-front"
+  ],
+  "required_roles": [
+    "title",
+    "subtitle",
+    "author",
+    "edition",
+    "tagline"
+  ],
+  "source": {
+    "file": "assets/cover-source.png",
+    "sha256": "REPLACE_WITH_64_HEX_SHA256",
+    "text_layers_editable": true,
+    "lossless_master": true
+  },
+  "targets": [
+    {
+      "id": "global-distribution-front",
+      "rendered_file": "renders/global-distribution-front.png",
+      "canvas_px": {
+        "width": 612,
+        "height": 792
+      },
+      "safe_regions": {
+        "front": {
+          "left": 30,
+          "top": 30,
+          "right": 582,
+          "bottom": 762
+        }
+      },
+      "text_blocks": [
+        {
+          "id": "title",
+          "role": "title",
+          "text": "REPLACE_WITH_APPROVED_TITLE_AND_EXPLICIT_LINE_BREAKS",
+          "font_file": "fonts/approved-font.ttf",
+          "font_size_px": 48,
+          "min_font_size_px": 36,
+          "tracking_px": 0,
+          "line_spacing_px": 4,
+          "align": "center",
+          "safe_region": "front",
+          "box_px": {
+            "x": 40,
+            "y": 180,
+            "width": 532,
+            "height": 150
+          }
+        }
+      ],
+      "visual_review": {
+        "status": "REQUIRED",
+        "reviewer": "",
+        "reviewed_at": "",
+        "render_sha256": ""
+      }
+    }
+  ]
+}

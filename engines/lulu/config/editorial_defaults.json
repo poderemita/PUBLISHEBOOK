@@ -1,0 +1,134 @@
+{
+  "pdf": {
+    "page_width_in": 6.0,
+    "page_height_in": 9.0,
+    "margin_top_in": 0.65,
+    "margin_bottom_in": 0.7,
+    "margin_inner_in": 0.75,
+    "margin_outer_in": 0.65,
+    "body_font": "Times-Roman",
+    "body_font_size_pt": 10.8,
+    "body_leading_pt": 14.0,
+    "h1_font": "Helvetica-Bold",
+    "h1_size_pt": 24.0,
+    "h1_leading_pt": 28.0,
+    "h2_font": "Helvetica-Bold",
+    "h2_size_pt": 16.0,
+    "h2_leading_pt": 20.0,
+    "h3_font": "Helvetica-Bold",
+    "h3_size_pt": 12.5,
+    "h3_leading_pt": 16.0,
+    "caption_font": "Helvetica",
+    "caption_size_pt": 9.0,
+    "code_font": "Courier",
+    "code_size_pt": 9.0,
+    "code_leading_pt": 11.5,
+    "note_size_pt": 9.0,
+    "table_size_pt": 9.0,
+    "title_size_pt": 30.0,
+    "title_leading_pt": 34.0,
+    "subtitle_size_pt": 14.0,
+    "subtitle_leading_pt": 18.0,
+    "toc_title_size_pt": 22.0,
+    "toc_body_size_pt": 10.5,
+    "toc_level1_size_pt": 9.5,
+    "toc_level2_size_pt": 9.0,
+    "small_role_min_size_pt": 9.0,
+    "running_heads": false
+  },
+  "epub": {
+    "body_font_stack": "Georgia, 'Times New Roman', serif",
+    "heading_font_stack": "Arial, Helvetica, sans-serif",
+    "body_line_height": 1.5,
+    "h1_ratio": 2.2,
+    "h2_ratio": 1.45,
+    "h3_ratio": 1.18,
+    "supporting_text_ratio": 0.9,
+    "table_text_ratio": 1.0,
+    "paragraph_text_indent_em": 1.2,
+    "max_image_width_percent": 100
+  },
+  "docx": {
+    "page_width_in": 6.0,
+    "page_height_in": 9.0,
+    "margin_in": 0.75,
+    "body_font": "Georgia",
+    "body_size_pt": 11.0,
+    "h1_font": "Arial",
+    "h1_size_pt": 24.0,
+    "h2_size_pt": 16.0,
+    "h3_size_pt": 13.0,
+    "code_font": "Courier New",
+    "code_size_pt": 9.0,
+    "caption_size_pt": 9.0,
+    "note_size_pt": 9.0,
+    "subtitle_size_pt": 13.0,
+    "title_extra_size_pt": 4.0,
+    "body_line_spacing_multiple": 1.15
+  },
+  "house_style_contract": {
+    "principle": "preserve one typographic hierarchy while adapting units and layout behavior to each format",
+    "pdf_digital_and_print_share_type_scale": true,
+    "pdf_body_size_pt_range": [
+      10.5,
+      11.5
+    ],
+    "pdf_body_leading_to_size_ratio_range": [
+      1.25,
+      1.4
+    ],
+    "pdf_body_size_pt": 10.8,
+    "pdf_body_leading_pt": 14.0,
+    "pdf_heading_body_ratio_ranges": {
+      "h1": [
+        2.0,
+        2.3
+      ],
+      "h2": [
+        1.35,
+        1.6
+      ],
+      "h3": [
+        1.1,
+        1.25
+      ]
+    },
+    "epub": {
+      "layout": "reflowable",
+      "root_font_size": "unspecified",
+      "body_line_height_range": [
+        1.4,
+        1.7
+      ],
+      "font_size_units": "relative",
+      "reader_font_and_size_overrides": "preserve"
+    },
+    "docx": {
+      "body_size_pt_range": [
+        10.5,
+        11.5
+      ],
+      "heading_styles_semantic": true,
+      "print_page_geometry_dependencies": false,
+      "heading_body_ratio_ranges": {
+        "h1": [
+          2.0,
+          2.3
+        ],
+        "h2": [
+          1.35,
+          1.6
+        ],
+        "h3": [
+          1.1,
+          1.25
+        ]
+      }
+    },
+    "exceptions_require": [
+      "reason",
+      "affected_formats",
+      "visual_review_record"
+    ]
+  }
+}

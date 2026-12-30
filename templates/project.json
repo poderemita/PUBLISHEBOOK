@@ -1,0 +1,22 @@
+{
+  "task": "produce",
+  "medium": "both",
+  "platform": "lulu",
+  "channel": "store",
+  "source": "book.md",
+  "title": "River Atlas",
+  "author": "Sample Author",
+  "products": [
+    "epub",
+    "docx",
+    "reading",
+    "interior"
+  ],
+  "print": {
+    "width": 152.4,
+    "height": 228.6,
+    "margin": 18,
+    "gutter": 4,
+    "bleed": 0
+  }
+}

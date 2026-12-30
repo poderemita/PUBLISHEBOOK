@@ -1,0 +1,19 @@
+{
+  "safety_mm": 12.7,
+  "bleed_mm": 3.175,
+  "min_ppi": 300,
+  "max_ppi": 600,
+  "store_min": [
+    625,
+    1000
+  ],
+  "store_max": [
+    10000,
+    10000
+  ],
+  "max_bytes": 5000000,
+  "retail": [
+    612,
+    792
+  ]
+}

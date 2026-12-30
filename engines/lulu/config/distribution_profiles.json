@@ -1,0 +1,116 @@
+{
+  "verified_on": "2026-10-18",
+  "default_distributor": "lulu",
+  "house_standard": {
+    "epub_version": "3.3",
+    "epubcheck_preferred_version": "5.4.0",
+    "epubcheck_spec_note": "EPUBCheck 5.4.0 is the latest production-ready version at this review; do not upgrade a book's declared EPUB version automatically.",
+    "reflowable": true,
+    "title_page_required": true,
+    "copyright_page_required": true,
+    "visual_contents_page_allowed": true,
+    "page_numbers_in_epub": false,
+    "epubcheck_required_for_final_release": true,
+    "ace_required_for_final_release": true,
+    "internal_image_alt_required_when_informative": true,
+    "english_first_edition_label": "1st Edition",
+    "non_english_edition_label_rule": "Require explicit metadata.edition; never apply an English fallback to a localized book.",
+    "external_gate_unavailable_blocks_artifact_delivery": false,
+    "isbn_unassigned_blocks_preisbn_delivery": false,
+    "editorial_score_separate_from_platform_readiness": true,
+    "ace_is_final_accessibility_confirmation": false,
+    "rtp_suffix": "-lulu-RTP",
+    "explicit_identifier_asset_activation": true,
+    "validation_updates_rebuild_complete_package": true,
+    "manual_accessibility_review_required": true
+  },
+  "profiles": {
+    "lulu": {
+      "label": "Lulu.com",
+      "default_channel": "global_distribution",
+      "default_isbn_strategy": "lulu_free",
+      "ebook_global_distribution_language_rule": "english_only",
+      "ebook_global_distribution_format_rule": "epub_only",
+      "isbn_required_for_global_distribution": true,
+      "free_isbn_publisher_of_record": "Lulu.com",
+      "epubcheck_min_major": 5,
+      "internal_image_max_pixels": 2000000,
+      "internal_image_formats": [
+        "jpg",
+        "jpeg",
+        "png",
+        "gif"
+      ],
+      "cover_master": {
+        "width_px": 1600,
+        "height_px": 2560,
+        "format": "jpg",
+        "color_mode": "RGB",
+        "editable_lossless_source_required": true,
+        "per_target_layout_required": true,
+        "raster_only_resize_allowed": false
+      },
+      "internal_epub_cover": {
+        "width_px": 1000,
+        "height_px": 1600,
+        "format": "jpg",
+        "color_mode": "RGB"
+      },
+      "sources": [
+        "https://help.lulu.com/en/support/solutions/articles/64000255592-publishing-an-ebook-for-global-distribution",
+        "https://help.lulu.com/en/support/solutions/articles/64000255463-mandatory-ebook-distribution-requirements",
+        "https://help.lulu.com/en/support/solutions/articles/64000255461-lulu-isbn-agreement",
+        "https://help.lulu.com/en/support/solutions/articles/64000282777-upload-your-cover-file",
+        "https://help.lulu.com/en/support/solutions/articles/64000308545-learn-more-about-accessible-ebooks",
+        "https://help.lulu.com/en/support/solutions/articles/64000255302-lulu-the-basics"
+      ],
+      "format_isbn_policy": {
+        "epub": "required_for_global_distribution; no reuse across bibliographic formats"
+      },
+      "barcode_policy": {
+        "epub": "never_embed_visual_barcode",
+        "docx": "never_embed_visual_barcode"
+      },
+      "epub_recommended_max_mb": 50,
+      "epub_reject_risk_mb": 500,
+      "global_distribution_epub_cover": {
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "required_width_px": 612,
+        "required_height_px": 792,
+        "recommended_dpi": 150,
+        "max_file_mb": 5,
+        "color_mode": "RGB"
+      },
+      "bookstore_ebook_cover": {
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "min_width_px": 625,
+        "min_height_px": 1000,
+        "max_width_px": 10000,
+        "max_height_px": 10000,
+        "recommended_width_px": 1600,
+        "recommended_height_px": 2560,
+        "max_file_mb": 5,
+        "color_mode": "RGB"
+      },
+      "delivery_formats": [
+        "epub",
+        "docx"
+      ],
+      "delivery_channels": [
+        "bookstore",
+        "global_distribution"
+      ],
+      "print_enabled": false,
+      "digital_pdf_enabled": false,
+      "epub_retail_warning_mb": 100
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "verified_on": "2026-10-18",
+  "rules": [
+    {
+      "id": "cover_general",
+      "scope": "general ebook creation",
+      "kind": "documented profile",
+      "value": "625x1000 minimum; 10000x10000 maximum; <=5 MB RGB JPG/PNG",
+      "source": "https://help.lulu.com/en/support/solutions/articles/64000255507-ebook-creation-the-basics",
+      "conflicts_with": "cover_global",
+      "resolution": "Channel alternatives; live uploader and preview confirmation required"
+    },
+    {
+      "id": "cover_global",
+      "scope": "Global Distribution",
+      "kind": "documented profile",
+      "value": "612x792 px; 72-300 ppi",
+      "source": "https://help.lulu.com/en/support/solutions/articles/64000255463-mandatory-ebook-distribution-requirements",
+      "conflicts_with": "cover_general",
+      "resolution": "Use configured global profile pending actual uploader confirmation"
+    },
+    {
+      "id": "internal_images",
+      "scope": "internal images",
+      "kind": "conservative house policy",
+      "value": 2000000,
+      "source": "https://help.lulu.com/en/support/solutions/articles/64000255463-mandatory-ebook-distribution-requirements",
+      "conflict": "Same page mentions 5.6 million and 2 million pixels",
+      "resolution": "Keep 2 million as house ceiling; review legibility and alt text"
+    },
+    {
+      "id": "epub_size",
+      "scope": "Global Distribution",
+      "kind": "recommendation and risk warnings",
+      "value": {
+        "recommended_mb": 50,
+        "general_retail_warning_mb": 100,
+        "distribution_rejection_risk_mb": 500
+      },
+      "sources": [
+        "https://help.lulu.com/en/support/solutions/articles/64000255463-mandatory-ebook-distribution-requirements",
+        "https://help.lulu.com/en/support/solutions/articles/64000255480-publishing-the-basics"
+      ],
+      "resolution": "Separate warnings; do not claim a universal hard upload maximum"
+    },
+    {
+      "id": "accessibility",
+      "scope": "self-reported accessibility",
+      "kind": "creator declaration",
+      "source": "https://help.lulu.com/en/support/solutions/articles/64000308545-learn-more-about-accessible-ebooks",
+      "resolution": "Ace plus human review; no automatic conformance claim"
+    },
+    {
+      "id": "converter",
+      "scope": "DOCX converted by Lulu",
+      "kind": "converter restrictions",
+      "source": "https://help.lulu.com/en/support/solutions/articles/64000255507-ebook-creation-the-basics",
+      "resolution": "Separate editable and conversion profiles; review downloaded converted EPUB"
+    }
+  ]
+}

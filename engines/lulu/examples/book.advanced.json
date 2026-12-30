@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "title": "Advanced Editorial QA Sample",
+    "subtitle": "Rich Text, Notes, Tables, Code and Cross-References",
+    "author": "Example Author",
+    "language": "en-US",
+    "publisher": "Example Imprint",
+    "description": "A stress-test manuscript for lulu-ebooks v1.7.1.",
+    "accessibility": {
+      "summary": "This publication uses semantic headings, navigation and alternative text for informative imagery.",
+      "access_modes": [
+        "textual",
+        "visual"
+      ],
+      "features": [
+        "alternativeText"
+      ]
+    },
+    "edition": "1st Edition",
+    "format_isbns": {
+      "epub": null,
+      "paperback": null,
+      "hardcover": null,
+      "pdf_ebook": null
+    }
+  },
+  "notes": [
+    {
+      "id": "note-semantics",
+      "kind": "footnote",
+      "content": [
+        {
+          "type": "text",
+          "text": "Semantic structure describes meaning independently from final page geometry."
+        }
+      ]
+    },
+    {
+      "id": "note-kindle",
+      "kind": "endnote",
+      "content": [
+        {
+          "type": "text",
+          "text": "Kindle Create remains the downstream step for KPF when KPF is desired."
+        }
+      ]
+    }
+  ],
+  "front_matter": [
+    {
+      "id": "copyright",
+      "title": "Copyright",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Copyright © 2026 Example Author. All rights reserved."
+        }
+      ],
+      "role": "copyright"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "semantic-master",
+      "title": "The Semantic Master",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "A professional workflow starts with "
+            },
+            {
+              "type": "strong",
+              "text": "meaning"
+            },
+            {
+              "type": "text",
+              "text": ", not page geometry"
+            },
+            {
+              "type": "note_ref",
+              "note_id": "note-semantics"
+            },
+            {
+              "type": "text",
+              "text": ". It can also preserve "
+            },
+            {
+              "type": "emphasis",
+              "text": "emphasis"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "inline code"
+            },
+            {
+              "type": "text",
+              "text": " and an "
+            },
+            {
+              "type": "link",
+              "text": "external link",
+              "href": "https://example.com"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading2",
+          "id": "three-renderings",
+          "text": "Three renderings"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "The table below summarizes the outputs. Later we can return to "
+            },
+            {
+              "type": "xref",
+              "target": "three-renderings",
+              "text": "this section"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "id": "formats-table",
+          "caption": "Publication outputs",
+          "numbered": true,
+          "header": [
+            "Format",
+            "Behavior",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "PDF",
+              "Fixed layout",
+              "Premium digital edition"
+            ],
+            [
+              "EPUB 3.3",
+              "Reflowable",
+              "Universal reading"
+            ],
+            [
+              "DOCX",
+              "Reflow-friendly",
+              "Kindle Create source"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "id": "workflow-figure",
+          "src": "assets/editorial-flow.png",
+          "alt": "Diagram showing a semantic master flowing to three outputs and then quality assurance.",
+          "caption": "One semantic master, three outputs, one QA gate.",
+          "numbered": true,
+          "width_percent": 90
+        },
+        {
+          "type": "callout",
+          "title": "Editorial rule",
+          "content": [
+            {
+              "type": "text",
+              "text": "Consistency does not require pixel-identical rendering across formats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical-content",
+      "title": "Technical Content",
+      "blocks": [
+        {
+          "type": "heading2",
+          "id": "code-example",
+          "text": "Code blocks"
+        },
+        {
+          "type": "code_block",
+          "id": "build-command",
+          "language": "bash",
+          "caption": "Build all three editions",
+          "code": "python scripts/build_all.py examples/book.advanced.json --out-dir /tmp/ebook-output"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "The Kindle source preserves a semantic note as a true Word note"
+            },
+            {
+              "type": "note_ref",
+              "note_id": "note-kindle"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "horizontal_rule"
+        },
+        {
+          "type": "bullet_list",
+          "items": [
+            {
+              "content": [
+                {
+                  "type": "strong",
+                  "text": "Preflight"
+                },
+                {
+                  "type": "text",
+                  "text": " before generation"
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "strong",
+                  "text": "Structural QA"
+                },
+                {
+                  "type": "text",
+                  "text": " after generation"
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "strong",
+                  "text": "Visual QA"
+                },
+                {
+                  "type": "text",
+                  "text": " before delivery"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "id": "about",
+      "title": "About the Sample",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "This sample exists to exercise the v1.7.1 Lulu publishing pipeline and its cross-format semantics."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "distribution": {
+    "distributor": "lulu",
+    "channel": "global_distribution",
+    "release_stage": "draft",
+    "isbn_strategy": "lulu_free",
+    "accessibility_claim": "unspecified",
+    "publisher_country": "US",
+    "publication_format": "epub",
+    "identifier_source_file": null,
+    "ace_report_file": null,
+    "design_assets": {
+      "global_distribution": {
+        "pdf": [],
+        "epub": [],
+        "docx": []
+      },
+      "bookstore": {
+        "pdf": [],
+        "epub": [],
+        "docx": []
+      },
+      "raw_formats": {
+        "pdf": [],
+        "epub": [],
+        "docx": []
+      }
+    },
+    "global_distribution_cover_image": null,
+    "bookstore_cover_image": null
+  }
+}

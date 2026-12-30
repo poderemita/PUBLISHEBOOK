@@ -1,0 +1,22 @@
+{
+  "version": "1.1.0",
+  "verified_at": "2026-10-07",
+  "platform": "clube",
+  "language": "pt-BR",
+  "formats_mm": {"A5": [148, 210], "16x23": [160, 230], "Pocket": [105, 148], "Quadrado": [200, 200], "A4": [210, 297]},
+  "minimum_pages": 20,
+  "maximum_pages": 700,
+  "maximum_interior_bytes": 50000000,
+  "full_cover_maximum_bytes": 50000000,
+  "component_cover_maximum_bytes": 10000000,
+  "minimum_safe_margin_mm": 20,
+  "recommended_inner_margin_mm": 25,
+  "minimum_effective_image_dpi": 300,
+  "cover_format": "JPEG",
+  "print_color_mode": "CMYK",
+  "print_pdf_standards": ["PDF/X-1a", "PDF/X-4"],
+  "default_print_binding": "paperback_flaps",
+  "source": "https://cloudchat3.cloudhumans.com/hc/clube-de-autores/articles/1767709833-como-publicar-no-clube-de-autores",
+  "limit_policy": "Decimal MB conservative local check; confirm byte convention in live uploader",
+  "product_policy": "20-700 is documented general range; confirm format, paper and binding combinations in live project"
+}

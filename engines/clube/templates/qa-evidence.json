@@ -1,0 +1,4 @@
+{
+  "checks": [],
+  "instructions": "Each manual/specialized review needs rule_id, artifact, sha256, status, reviewer, checked_at, evidence_file, evidence_sha256; NOT_APPLICABLE also needs reason. Relative evidence files resolve against this JSON. Never attest reviews not performed."
+}

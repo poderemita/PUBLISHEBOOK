@@ -1,0 +1,750 @@
+[
+  {
+    "request": "Fix this paragraph",
+    "project": {
+      "task": "edit"
+    },
+    "expect": {
+      "expert": "linguistics",
+      "ask": false
+    }
+  },
+  {
+    "request": "Review this chapter",
+    "project": {
+      "task": "chapter"
+    },
+    "expect": {
+      "expert": "development",
+      "ask": false
+    }
+  },
+  {
+    "request": "Find primary sources",
+    "project": {
+      "task": "research"
+    },
+    "expect": {
+      "expert": "research",
+      "ask": false
+    }
+  },
+  {
+    "request": "Draft a novel",
+    "project": {
+      "task": "write"
+    },
+    "expect": {
+      "expert": "development",
+      "ask": true
+    }
+  },
+  {
+    "request": "Check final proofs",
+    "project": {
+      "task": "proof"
+    },
+    "expect": {
+      "expert": "proofreader",
+      "ask": false
+    }
+  },
+  {
+    "request": "Audit my book",
+    "project": {
+      "task": "audit"
+    },
+    "expect": {
+      "expert": "qa",
+      "ask": false
+    }
+  },
+  {
+    "request": "Design the jacket",
+    "project": {
+      "task": "cover"
+    },
+    "expect": {
+      "expert": "creative",
+      "ask": true
+    }
+  },
+  {
+    "request": "Prepare a book",
+    "project": {
+      "task": "produce"
+    },
+    "expect": {
+      "expert": "director",
+      "ask": true
+    }
+  },
+  {
+    "request": "Develop my book",
+    "project": {
+      "task": "full"
+    },
+    "expect": {
+      "expert": "director",
+      "ask": true
+    }
+  },
+  {
+    "request": "Write in en-US. Report in pt-BR.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "en-US",
+      "report_language": "pt-BR"
+    },
+    "expect": {
+      "language": "en-US",
+      "report_language": "pt-BR",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in es-MX. Report in en-US.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "es-MX",
+      "report_language": "en-US"
+    },
+    "expect": {
+      "language": "es-MX",
+      "report_language": "en-US",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in de-DE. Report in ja.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "de-DE",
+      "report_language": "ja"
+    },
+    "expect": {
+      "language": "de-DE",
+      "report_language": "ja",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in ar. Report in en-US.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "ar",
+      "report_language": "en-US"
+    },
+    "expect": {
+      "language": "ar",
+      "report_language": "en-US",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in zh-Hant. Report in fr.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "zh-Hant",
+      "report_language": "fr"
+    },
+    "expect": {
+      "language": "zh-Hant",
+      "report_language": "fr",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in ko. Report in de.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "ko",
+      "report_language": "de"
+    },
+    "expect": {
+      "language": "ko",
+      "report_language": "de",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in he. Report in en-GB.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "he",
+      "report_language": "en-GB"
+    },
+    "expect": {
+      "language": "he",
+      "report_language": "en-GB",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in fr-CA. Report in en-US.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "fr-CA",
+      "report_language": "en-US"
+    },
+    "expect": {
+      "language": "fr-CA",
+      "report_language": "en-US",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in pt-BR. Report in pt-PT.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "pt-BR",
+      "report_language": "pt-PT"
+    },
+    "expect": {
+      "language": "pt-BR",
+      "report_language": "pt-PT",
+      "ask": false
+    }
+  },
+  {
+    "request": "Write in hi. Report in en-US.",
+    "project": {
+      "task": "write",
+      "medium": "digital",
+      "language": "hi",
+      "report_language": "en-US"
+    },
+    "expect": {
+      "language": "hi",
+      "report_language": "en-US",
+      "ask": false
+    }
+  },
+  {
+    "request": "Prepare epub for lulu",
+    "project": {
+      "task": "produce",
+      "products": [
+        "epub"
+      ],
+      "platform": "lulu"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare docx for lulu",
+    "project": {
+      "task": "produce",
+      "products": [
+        "docx"
+      ],
+      "platform": "lulu"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": null,
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare reading for lulu",
+    "project": {
+      "task": "produce",
+      "products": [
+        "reading"
+      ],
+      "platform": "lulu"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare front for lulu",
+    "project": {
+      "task": "produce",
+      "products": [
+        "front"
+      ],
+      "platform": "lulu"
+    },
+    "expect": {
+      "expert": "designer",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare interior for lulu",
+    "project": {
+      "task": "produce",
+      "products": [
+        "interior"
+      ],
+      "platform": "lulu"
+    },
+    "expect": {
+      "expert": "print",
+      "medium": "print",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare wrap for lulu",
+    "project": {
+      "task": "produce",
+      "products": [
+        "wrap"
+      ],
+      "platform": "lulu"
+    },
+    "expect": {
+      "expert": "print",
+      "medium": "print",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare epub for clube",
+    "project": {
+      "task": "produce",
+      "products": [
+        "epub"
+      ],
+      "platform": "clube"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare docx for clube",
+    "project": {
+      "task": "produce",
+      "products": [
+        "docx"
+      ],
+      "platform": "clube"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": null,
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare reading for clube",
+    "project": {
+      "task": "produce",
+      "products": [
+        "reading"
+      ],
+      "platform": "clube"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare front for clube",
+    "project": {
+      "task": "produce",
+      "products": [
+        "front"
+      ],
+      "platform": "clube"
+    },
+    "expect": {
+      "expert": "designer",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare interior for clube",
+    "project": {
+      "task": "produce",
+      "products": [
+        "interior"
+      ],
+      "platform": "clube"
+    },
+    "expect": {
+      "expert": "print",
+      "medium": "print",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare wrap for clube",
+    "project": {
+      "task": "produce",
+      "products": [
+        "wrap"
+      ],
+      "platform": "clube"
+    },
+    "expect": {
+      "expert": "print",
+      "medium": "print",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare epub for local",
+    "project": {
+      "task": "produce",
+      "products": [
+        "epub"
+      ],
+      "platform": "local"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare docx for local",
+    "project": {
+      "task": "produce",
+      "products": [
+        "docx"
+      ],
+      "platform": "local"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": null,
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare reading for local",
+    "project": {
+      "task": "produce",
+      "products": [
+        "reading"
+      ],
+      "platform": "local"
+    },
+    "expect": {
+      "expert": "digital",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare front for local",
+    "project": {
+      "task": "produce",
+      "products": [
+        "front"
+      ],
+      "platform": "local"
+    },
+    "expect": {
+      "expert": "designer",
+      "medium": "digital",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare interior for local",
+    "project": {
+      "task": "produce",
+      "products": [
+        "interior"
+      ],
+      "platform": "local"
+    },
+    "expect": {
+      "expert": "print",
+      "medium": "print",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Prepare wrap for local",
+    "project": {
+      "task": "produce",
+      "products": [
+        "wrap"
+      ],
+      "platform": "local"
+    },
+    "expect": {
+      "expert": "print",
+      "medium": "print",
+      "language": "en-US"
+    }
+  },
+  {
+    "request": "Lulu retail ebook in fr, ISBN pending",
+    "project": {
+      "task": "produce",
+      "platform": "lulu",
+      "channel": "retail",
+      "products": [
+        "epub"
+      ],
+      "language": "fr"
+    },
+    "expect": {
+      "pending": "retail_ebook",
+      "language": "fr",
+      "issues": 2
+    }
+  },
+  {
+    "request": "Lulu retail ebook in pt-BR, ISBN pending",
+    "project": {
+      "task": "produce",
+      "platform": "lulu",
+      "channel": "retail",
+      "products": [
+        "epub"
+      ],
+      "language": "pt-BR"
+    },
+    "expect": {
+      "pending": "retail_ebook",
+      "language": "pt-BR",
+      "issues": 2
+    }
+  },
+  {
+    "request": "Lulu retail ebook in es, ISBN pending",
+    "project": {
+      "task": "produce",
+      "platform": "lulu",
+      "channel": "retail",
+      "products": [
+        "epub"
+      ],
+      "language": "es"
+    },
+    "expect": {
+      "pending": "retail_ebook",
+      "language": "es",
+      "issues": 2
+    }
+  },
+  {
+    "request": "Lulu retail ebook in de, ISBN pending",
+    "project": {
+      "task": "produce",
+      "platform": "lulu",
+      "channel": "retail",
+      "products": [
+        "epub"
+      ],
+      "language": "de"
+    },
+    "expect": {
+      "pending": "retail_ebook",
+      "language": "de",
+      "issues": 2
+    }
+  },
+  {
+    "request": "Lulu retail ebook in en-US, ISBN pending",
+    "project": {
+      "task": "produce",
+      "platform": "lulu",
+      "channel": "retail",
+      "products": [
+        "epub"
+      ],
+      "language": "en-US"
+    },
+    "expect": {
+      "pending": "retail_ebook",
+      "language": "en-US",
+      "issues": 1
+    }
+  },
+  {
+    "request": "Print and ebook for lulu",
+    "project": {
+      "task": "full",
+      "platform": "lulu",
+      "products": [
+        "epub",
+        "interior"
+      ]
+    },
+    "expect": {
+      "medium": "both",
+      "expert": "print",
+      "pending": "interior"
+    }
+  },
+  {
+    "request": "Print and ebook for clube",
+    "project": {
+      "task": "full",
+      "platform": "clube",
+      "products": [
+        "epub",
+        "interior"
+      ]
+    },
+    "expect": {
+      "medium": "both",
+      "expert": "print",
+      "pending": "interior"
+    }
+  },
+  {
+    "request": "Print and ebook for local",
+    "project": {
+      "task": "full",
+      "platform": "local",
+      "products": [
+        "epub",
+        "interior"
+      ]
+    },
+    "expect": {
+      "medium": "both",
+      "expert": "print",
+      "pending": "interior"
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"language\":\"bad_123\"}",
+    "project": {
+      "task": "produce",
+      "language": "bad_123"
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"language\":\"zz\"}",
+    "project": {
+      "task": "produce",
+      "language": "zz"
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"medium\":\"digital\",\"products\":[\"wrap\"]}",
+    "project": {
+      "task": "produce",
+      "medium": "digital",
+      "products": [
+        "wrap"
+      ]
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"medium\":\"print\",\"products\":[\"epub\"]}",
+    "project": {
+      "task": "produce",
+      "medium": "print",
+      "products": [
+        "epub"
+      ]
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"platform\":\"invalid\"}",
+    "project": {
+      "task": "produce",
+      "platform": "invalid"
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"products\":[\"docx\",\"docx\"]}",
+    "project": {
+      "task": "produce",
+      "products": [
+        "docx",
+        "docx"
+      ]
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"publish\":true}",
+    "project": {
+      "task": "produce",
+      "publish": true
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"print\":{\"width\":-1,\"height\":210,\"margin\":10}}",
+    "project": {
+      "task": "produce",
+      "print": {
+        "width": -1,
+        "height": 210,
+        "margin": 10
+      }
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"report_language\":\"invalid_123\"}",
+    "project": {
+      "task": "produce",
+      "report_language": "invalid_123"
+    },
+    "expect": {
+      "reject": true
+    }
+  },
+  {
+    "request": "Reject invalid or unauthorized settings {\"products\":[\"zip\"]}",
+    "project": {
+      "task": "produce",
+      "products": [
+        "zip"
+      ]
+    },
+    "expect": {
+      "reject": true
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+ "always_active": ["SKILL.md"],
+ "on_demand": ["references/*.md", "scripts/*.py", "schemas/*.json", "config/*.json", "templates/*"],
+ "historical": [],
+ "excluded": ["tests/*", "examples/*", "__pycache__/*", "DISTRIBUTION.json"]
+}

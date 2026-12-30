@@ -1,0 +1,6 @@
+interface:
+  display_name: "lulu-ebooks"
+  short_description: "Lulu book editing, production, and validation"
+  default_prompt: "Use $publishebook to review and produce a Lulu edition."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "lulu-ebooks",
+  "scope": {
+    "language": "en-US",
+    "delivery_formats": [
+      "DOCX",
+      "EPUB"
+    ],
+    "channels": [
+      "bookstore",
+      "global_distribution"
+    ],
+    "required_product_roles": [
+      "epub",
+      "editable_docx",
+      "ebook_upload_cover"
+    ],
+    "role_extensions": {
+      "epub": [
+        ".epub"
+      ],
+      "editable_docx": [
+        ".docx"
+      ],
+      "ebook_upload_cover": [
+        ".jpg",
+        ".jpeg",
+        ".png"
+      ]
+    },
+    "prohibited_delivery_products": [
+      "digital PDF",
+      "print interior",
+      "print cover",
+      "print proof",
+      "duplicate EPUB replica"
+    ],
+    "canonical_counts": {
+      "epub": 1,
+      "editable_docx": 1,
+      "cover_per_channel": 1
+    },
+    "epub_channel_scope": [
+      "bookstore",
+      "global_distribution"
+    ],
+    "epub_replicas_allowed": false,
+    "technical_directory": "<project>/Work Files/<platform>/Technical/<Title>"
+  },
+  "commands": {
+    "skill_check": "scripts/validate_skill.py",
+    "distribution_check": "scripts/validate_distribution.py",
+    "build": "scripts/build_all.py",
+    "qa": "scripts/qa_report.py",
+    "package": "scripts/package_delivery.py"
+  },
+  "quality_policy": {
+    "never_promote_not_available_to_pass": true,
+    "readiness_requires_candidate_bound_evidence": true,
+    "automated_qa_does_not_claim_human_or_platform_review": true,
+    "missing_isbn_blocks_global_distribution_readiness_only": true,
+    "allow_complete_non_rtp_delivery": true
+  },
+  "output_policy": {
+    "generate_python_files_in_book_directories": false,
+    "keep_skill_tools_inside_skill_scripts_directory": true,
+    "qa_reports_are_not_delivery_products": true,
+    "generate_delivery_zip": false,
+    "keep_technical_files_under_platform": false,
+    "non_delivery_directory": "<project>/Work Files/<platform>/",
+    "document_directory": "<title>/",
+    "cover_directory": "<title>/Images/"
+  }
+}

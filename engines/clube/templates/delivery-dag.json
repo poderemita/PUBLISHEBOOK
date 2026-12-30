@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "nodes": {
+    "source_corpus": {
+      "depends_on": []
+    },
+    "semantic_master": {
+      "depends_on": [
+        "source_corpus"
+      ]
+    },
+    "epub": {
+      "depends_on": [
+        "semantic_master"
+      ]
+    },
+    "pdf": {
+      "depends_on": [
+        "semantic_master"
+      ]
+    },
+    "kindle_docx": {
+      "depends_on": [
+        "semantic_master"
+      ]
+    },
+    "metadata": {
+      "depends_on": [
+        "semantic_master"
+      ]
+    },
+    "external_qa": {
+      "depends_on": [
+        "epub"
+      ]
+    },
+    "release_manifest": {
+      "depends_on": [
+        "epub",
+        "pdf",
+        "kindle_docx",
+        "metadata",
+        "external_qa"
+      ]
+    },
+    "clube_package": {
+      "depends_on": [
+        "release_manifest"
+      ]
+    }
+  }
+}
