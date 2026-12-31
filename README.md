@@ -21,7 +21,7 @@ A small revision can change page count, spine width, and cover alignment. PUBLIS
 Clone the repository into your personal skills directory.
 
 ~~~bash
-git clone https://github.com/poderemita/PUBLISHEBOOK.git ~/.codex/skills/publishebook
+git clone https://github.com/poderemita/PUBLISHEBOOK.git ~/.agents/skills/publishebook
 ~~~
 
 Open a new Codex session and try this request.
@@ -46,3 +46,22 @@ python scripts/publishebook.py plan templates/project.json
 PDF rendering uses Chrome. Full EPUB validation requires EPUBCheck and DAISY Ace. See the [production guide](references/production.md) for setup, sample builds, and delivery instructions.
 
 PUBLISHEBOOK prepares local files and records outstanding checks. It does not upload your book or guarantee publisher acceptance. Review [publisher requirements](references/products.md) and the [quality checklist](references/quality.md) before submission.
+
+## Technical reference
+
+| Component | Details |
+| --- | --- |
+| Skill version | 2.0.0 |
+| Codex entry point | [Instructions](SKILL.md) |
+| Supporting material | [Task guides](references/) |
+| Runtime and integrations | Python 3.11+ runs the production workflow. PyMuPDF, langcodes, Pandoc, and the two engine dependency lists support different export paths. Publishing accounts are separate. |
+
+**Installation check.** Open a new Codex session and invoke `$publishebook`. The installed folder should contain `SKILL.md` directly. Keep its supporting directories together and store project files separately.
+
+**Verification.** Start with the sample plan. Check the actual EPUB, print geometry, and cover against the selected channel before submission.
+
+## Updates and support
+
+Review the [change history](https://github.com/poderemita/PUBLISHEBOOK/commits/main/) for fixes and enhancements. Record the commit ID when reproducing a result. To update, replace the complete skill folder from a single revision and repeat the verification step.
+
+For help, [open an issue](https://github.com/poderemita/PUBLISHEBOOK/issues) with the version, operating system, steps to reproduce, and expected and actual results. Remove credentials and private project data.
